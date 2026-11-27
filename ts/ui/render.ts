@@ -6,6 +6,7 @@ import { renderCharts } from './charts';
 import { renderFilters } from './filters';
 import { renderContractKpis, renderKpis } from './kpis';
 import { renderMonthSelect } from './selectors';
+import { atualizarBotaoEditar } from './lancamento';
 import { renderHistoryTable, renderTable } from './tables';
 
 function renderFooter(temDados: boolean): void {
@@ -26,6 +27,7 @@ export function renderAll(): void {
   renderFilters(renderAll);
   renderContractKpis();
   renderHistoryTable();
+  atualizarBotaoEditar();
   renderFooter(temDados);
   if (temDados) {
     renderKpis();

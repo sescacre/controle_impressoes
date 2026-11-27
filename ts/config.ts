@@ -22,7 +22,7 @@ export const CONTRATO_ANUAL = { impressao: 57720.00, locacao: 29952.00, total: 8
 
 // Login validado no servidor contra a tabela `usuarios` (ver POST /api/auth/login em
 // server/api.js) — nenhuma credencial fica mais no bundle do cliente.
-export const ADMIN_BUTTON_IDS = ['btnNovoMes', 'btnExcel', 'btnSql', 'btnRecibo', 'btnCadastrarUsuario', 'historyPanel'];
+export const ADMIN_BUTTON_IDS = ['btnNovoMes', 'btnEditarMes','btnExcel', 'btnSql', 'btnRecibo', 'btnCadastrarUsuario', 'historyPanel'];
 
 export const CDN = {
   swal: {
